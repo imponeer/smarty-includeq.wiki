@@ -14,7 +14,7 @@ Imponeer\Contracts\Smarty\Extension\SmartyExtensionInterface
 |[getBasename](#smartyresourceinterfacegetbasename)|Gets basename for compiled filename|
 |[getContent](#smartyresourceinterfacegetcontent)|Load template's source into current template|
 |[getName](#smartyresourceinterfacegetname)|Gets name how to register this extension|
-|[populate](#smartyresourceinterfacepopulate)|Populate source with meta data from resource|
+|[populate](#smartyresourceinterfacepopulate)|Populate source with metadata from resource|
 
 
 
@@ -110,10 +110,10 @@ Gets name how to register this extension
 **Description**
 
 ```php
-public populate (\Smarty_Template_Source $source, \Smarty_Internal_Template $template)
+public populate (\Smarty_Template_Source $source, \Smarty_Internal_Template|null $template)
 ```
 
-Populate source with meta data from resource
+Populate source with metadata from resource
 
 
 
@@ -121,7 +121,7 @@ Populate source with meta data from resource
 
 * `(\Smarty_Template_Source) $source`
 : source
-* `(\Smarty_Internal_Template) $template`
+* `(\Smarty_Internal_Template|null) $template`
 : template
 
 **Return Values**
